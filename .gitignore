@@ -9,6 +9,8 @@ node_modules/
 # Production
 /build
 /dist
+Admin_Vente_en_ligne/dist/
+vente_en_ligne/dist/
 
 # Misc
 .DS_Store
