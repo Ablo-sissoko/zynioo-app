@@ -1,0 +1,584 @@
+{
+	"info": {
+		"_postman_id": "b98d37d1-39d6-4fed-9bef-a2d591270540",
+		"name": "Zynioo",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "13528630"
+	},
+	"item": [
+		{
+			"name": "Produits",
+			"item": [
+				{
+					"name": "Formations",
+					"item": [
+						{
+							"name": "creation de formation",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"name\":\"Formation sur l'infographie\",\n    \"description\":\"Formation sur l'infographie\",\n    \"price\":\"3000\",\n    \"type\":\"formation\",\n    \"modele_tarification\":\"prix_unique\",\n    \"category_id\":\"3\",\n    \"cle_public\": \"348uhjsfdbjheeb2039\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/product/create",
+									"protocol": "https",
+									"host": [
+										"deegipay",
+										"com"
+									],
+									"path": [
+										"backend_zynioo",
+										"api",
+										"v1",
+										"zynioo",
+										"product",
+										"create"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "creation de chapitre formation",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"product_id\":\"7\",\n    \"titre\":\"Ma 4e formation\",\n    \"description\":\"Bienvenue sur notre site 4\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/formations/chapitres/create",
+									"protocol": "https",
+									"host": [
+										"deegipay",
+										"com"
+									],
+									"path": [
+										"backend_zynioo",
+										"api",
+										"v1",
+										"zynioo",
+										"formations",
+										"chapitres",
+										"create"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "creation de sous chapitre formation",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"chapitre_id\":\"1\",\n    \"titre\":\"Ma 2e sous chapitre\",\n    \"description\":\"Bienvenue sur notre sous chapitre 2\",\n    \"type_contenu\": \"code_integration\",  // url ou code_integration\n    // \"url_video\": \"<iframe width=\"1038\" height=\"584\" src=\"https://www.youtube.com/embed/pi-ZDTKhIfg\" title=\"GALO TANAN AVEC USHER\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\",\n    \"url_video\": \"<iframe width=\\\"1038\\\" height=\\\"584\\\" src=\\\"https://www.youtube.com/embed/pi-ZDTKhIfg\\\" title=\\\"GALO TANAN AVEC USHER\\\" frameborder=\\\"0\\\" allow=\\\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\\\" referrerpolicy=\\\"strict-origin-when-cross-origin\\\" allowfullscreen></iframe>\",\n    \"contenu_cours\": \"\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/formations/chapitres/sous-titres/create",
+									"protocol": "https",
+									"host": [
+										"deegipay",
+										"com"
+									],
+									"path": [
+										"backend_zynioo",
+										"api",
+										"v1",
+										"zynioo",
+										"formations",
+										"chapitres",
+										"sous-titres",
+										"create"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "afficher tous les chapitres",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/formations/chapitres/read",
+									"protocol": "https",
+									"host": [
+										"deegipay",
+										"com"
+									],
+									"path": [
+										"backend_zynioo",
+										"api",
+										"v1",
+										"zynioo",
+										"formations",
+										"chapitres",
+										"read"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "afficher tous les sous chapitres",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/formations/chapitres/sous-titres/read",
+									"protocol": "https",
+									"host": [
+										"deegipay",
+										"com"
+									],
+									"path": [
+										"backend_zynioo",
+										"api",
+										"v1",
+										"zynioo",
+										"formations",
+										"chapitres",
+										"sous-titres",
+										"read"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "creation de produit",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"Test 3\",\n    \"description\":\"Test\",\n    \"price\":\"100\",\n    \"type\":\"telechargeable\",\n    \"modele_tarification\":\"prix_unique\",\n    \"category_id\":\"1\",\n    \"cle_public\": \"348uhjsfdbjheeb2039\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/product/create",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"product",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "afficher tous les produits",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"cle_public\": \"348uhjsfdbjheeb2039\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/product/read",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"product",
+								"read"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ajout de fichier",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "product_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "type",
+									"value": "banner",
+									"description": "image / banner / document",
+									"type": "text"
+								},
+								{
+									"key": "banner",
+									"type": "file",
+									"src": "/Users/apple/Downloads/fond-colore-carres-bleus-rouges_888418-42850.avif"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/product/fichiers/create",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"product",
+								"fichiers",
+								"create"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Faqs",
+			"item": [
+				{
+					"name": "afficher tous les faqs",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    // \"product_id\":\"\" // PAR DEFAUT\n    \"product_id\":\"1\"\n    // \"cle_public\": \"348uhjsfdbjheeb2039\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/faqs/read",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"faqs",
+								"read"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "afficher tous les faqs et les produits Copy",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"cle_public\": \"348uhjsfdbjheeb2039\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/faqs_and_products/read",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"faqs_and_products",
+								"read"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "creation de faqs",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"product_id\":\"1\",\n    \"question\":\"Test\",\n    \"answer\":\"test 1\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/faqs/create",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"faqs",
+								"create"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Categories",
+			"item": [
+				{
+					"name": "creation de categorie",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"Test 1\",\n    \"description\":\"Test\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/category/create",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"category",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "afficher toutes les categories",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/category/read",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"category",
+								"read"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "afficher toutes les categories activees",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/category_of_products/read",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"category_of_products",
+								"read"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "supprimer une categorie",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"id\":\"5\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/category/delete",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"category",
+								"delete"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Boutiques",
+			"item": [
+				{
+					"name": "creation de boutique",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"user_id\":\"1\",\n    \"nom_boutique\":\"Test\",\n    \"description\":\"Test\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://deegipay.com/backend_zynioo/api/v1/zynioo/boutique/create",
+							"protocol": "https",
+							"host": [
+								"deegipay",
+								"com"
+							],
+							"path": [
+								"backend_zynioo",
+								"api",
+								"v1",
+								"zynioo",
+								"boutique",
+								"create"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Lien test",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://deegipay.com/backend_zynioo/",
+					"protocol": "https",
+					"host": [
+						"deegipay",
+						"com"
+					],
+					"path": [
+						"backend_zynioo",
+						""
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
